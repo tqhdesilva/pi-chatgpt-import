@@ -1,0 +1,17 @@
+{
+	"name": "@tdesilva/pi-chatgpt-import",
+	"version": "0.1.0",
+	"description": "Pi slash command for importing ChatGPT shared chats as temp-file context handles.",
+	"keywords": [
+		"pi-package"
+	],
+	"pi": {
+		"extensions": [
+			"./extensions"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"license": "MIT"
+}
