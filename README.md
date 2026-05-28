@@ -29,14 +29,26 @@ The transcript itself is not embedded in context. The agent can choose to use `r
 
 ## Install
 
-From this repository:
+From git after the repository has been pushed:
 
 ```bash
-pi install ./packages/chatgpt-import
+pi install git:github.com/tqhdesilva/pi-chatgpt-import
+```
+
+From npm after publish:
+
+```bash
+pi install npm:@tdesilva/pi-chatgpt-import
+```
+
+From a local checkout:
+
+```bash
+pi install .
 ```
 
 Temporary install:
 
 ```bash
-pi -e ./packages/chatgpt-import
+pi -e .
 ```
